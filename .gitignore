@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/
+*.log
+.DS_Store
+coverage/
+.vite/
+data-fake/
+.deploy-stamp
+sandbox-build.log
+
+# Local credentials, databases and private course materials
+*.pem
+*.key
+*.p12
+*.db
+*.db-*
+*.sqlite*
+*.env
+*.env.local
+roster*.csv
+exam-banks/
+/grading/
+config-local/

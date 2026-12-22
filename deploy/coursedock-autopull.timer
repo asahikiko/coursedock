@@ -1,0 +1,11 @@
+[Unit]
+Description=Check CourseDock origin/main every two minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=2min
+Persistent=true
+Unit=coursedock-autopull.service
+
+[Install]
+WantedBy=timers.target

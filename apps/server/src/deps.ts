@@ -1,0 +1,46 @@
+import type { Env } from './env.ts';
+import type { CourseConfig } from './config/load.ts';
+import type { Db } from './db/index.ts';
+import type { usersRepo } from './db/users.ts';
+import type { tokensRepo } from './db/tokens.ts';
+import type { threadsRepo } from './db/threads.ts';
+import type { messagesRepo } from './db/messages.ts';
+import type { usageRepo } from './db/usage.ts';
+import type { courseInfoRepo } from './db/course-info.ts';
+import type { libraryRepo } from './db/library.ts';
+import type { announcementsRepo } from './db/announcements.ts';
+import type { assignmentsRepo } from './assignments/repo.ts';
+import type { groupsRepo } from './db/groups.ts';
+import type { apiKeysRepo } from './db/api-keys.ts';
+import type { scoresRepo } from './grading/repo.ts';
+import type { AvatarStore } from './profile/avatars.ts';
+import type { RelayGrants } from './relay/grants.ts';
+import type { TurnBroker } from './chat/broker.ts';
+import type { EventBus } from './events/bus.ts';
+import type { ConnectorRegistry } from './connectors/index.ts';
+import type { AttemptRegistry } from './chat/attempts.ts';
+
+export type AppDeps = {
+  env: Env;
+  config: CourseConfig;
+  db: Db;
+  users: ReturnType<typeof usersRepo>;
+  tokens: ReturnType<typeof tokensRepo>;
+  threads: ReturnType<typeof threadsRepo>;
+  messages: ReturnType<typeof messagesRepo>;
+  usage: ReturnType<typeof usageRepo>;
+  courseInfo: ReturnType<typeof courseInfoRepo>;
+  library: ReturnType<typeof libraryRepo>;
+  announcements: ReturnType<typeof announcementsRepo>;
+  assignments: ReturnType<typeof assignmentsRepo>;
+  groups: ReturnType<typeof groupsRepo>;
+  apiKeys: ReturnType<typeof apiKeysRepo>;
+  scores: ReturnType<typeof scoresRepo>;
+  avatars: AvatarStore;
+  grants: RelayGrants;
+  broker: TurnBroker;
+  bus: EventBus;
+  connectors: ConnectorRegistry;
+  /** Running turns, so server-side tools reached through the relay can act for the right student and chat. */
+  attempts: AttemptRegistry;
+};

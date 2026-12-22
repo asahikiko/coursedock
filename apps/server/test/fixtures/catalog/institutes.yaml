@@ -1,0 +1,51 @@
+# Synthetic catalog for routing and billing tests.
+institutes:
+  demo:
+    label: DEMO
+    emailDomains: [example.edu]
+    routes: &demo
+      - { provider: primary, model: gpt-6-sol }
+      - { provider: primary, model: gpt-6-astra }
+      - { provider: secondary, model: gpt-6-sol }
+      - { provider: secondary, model: gpt-6-luna }
+      - { provider: secondary, model: gpt-6.2-astra }
+      - { provider: secondary, model: gpt-6-astra }
+      - { provider: secondary, model: claude-sonnet-5-5 }
+      - { provider: secondary, model: claude-opus-5-5 }
+      - { provider: kimi, model: kimi-k3 }
+      - { provider: kimi, model: kimi-k3, harness: codex }
+      - { provider: kimi, model: kimi-k3, harness: claude-code }
+    failover: [primary, secondary, openrouter]
+    budgets:
+      monthlyUsd: null
+      perStudentMonthlyUsd: null
+      perStudentProvider:
+        primary: { usd: 20, renews: monthly }
+        secondary: { usd: 20, renews: monthly }
+        kimi: { usd: 20, renews: never }
+  north:
+    label: NORTH
+    emailDomains: [north.example.edu]
+    routes:
+      - { provider: partner, model: gpt-6-astra }
+    budgets: { monthlyUsd: null, perStudentMonthlyUsd: v1 }
+  east:
+    label: EAST
+    emailDomains: [east.example.edu]
+    routes:
+      - { provider: east-kimi, model: kimi-k3.1-pro }
+    budgets:
+      monthlyUsd: null
+      perStudentMonthlyUsd: null
+      perStudentProvider:
+        east-kimi: { usd: 12, renews: never }
+  west:
+    label: WEST
+    emailDomains: [west.example.edu]
+    routes:
+      - { provider: west, model: glm-5.3 }
+    budgets: { monthlyUsd: null, perStudentMonthlyUsd: null }
+adminRoutes: *demo
+examAssistant:
+  route: { provider: secondary, model: gpt-6.2-astra }
+  effort: medium

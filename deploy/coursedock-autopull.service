@@ -1,0 +1,11 @@
+# Oneshot run of deploy/autopull-v2.sh, started by coursedock-autopull.timer.
+# Install: deploy/install-systemd-user.sh (symlinks the units and enables the timer).
+[Unit]
+Description=Update CourseDock from origin/main
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/sh %h/coursedock/deploy/autopull-v2.sh

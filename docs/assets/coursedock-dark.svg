@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="104" viewBox="-15 0 480 104" role="img" aria-labelledby="title">
+  <title id="title">CourseDock</title>
+  <g fill="#7b84ee">
+    <g transform="translate(4 14) scale(3.5)">
+      <path d="M2.5 17C8 3 14 21 21.5 5" fill="none" stroke="#7b84ee" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="2.5" cy="17" r="1.8"/>
+      <circle cx="11.3" cy="11.8" r="1.8"/>
+      <circle cx="21.5" cy="5" r="1.8"/>
+      <circle cx="7" cy="6.5" r="1.5" fill="#e06aa4"/>
+      <circle cx="17" cy="17.5" r="1.5" fill="#e06aa4"/>
+    </g>
+    <text x="105" y="73" font-family="Avenir Next, Avenir, Segoe UI, sans-serif" font-weight="600" font-size="60" letter-spacing="1.5"><tspan fill="#e9eaf0">Course</tspan><tspan font-family="Menlo, Consolas, monospace" font-size="55" letter-spacing="1">Dock</tspan></text>
+  </g>
+</svg>

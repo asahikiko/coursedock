@@ -1,0 +1,10 @@
+providers:
+  fake:
+    label: Fake provider
+    apiKeyEnv: FAKE_API_KEY
+    endpoints:
+      responses: http://127.0.0.1:3199/v1
+      chat: http://127.0.0.1:3199/v1
+      anthropic: http://127.0.0.1:3199
+    models: { gpt-fake: gpt-fake-upstream, claude-fake: claude-fake-upstream, kimi-fake: kimi-fake-upstream }
+    pricing: { default: { input: 5, cachedInput: 0.5, output: 30, multiplier: 0.7 } }

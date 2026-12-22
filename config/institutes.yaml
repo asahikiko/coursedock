@@ -1,0 +1,11 @@
+# Fictional course. Use your own domains and spending limits.
+institutes:
+  demo:
+    label: Demo University
+    emailDomains: [example.edu]
+    routes: &demo
+      - { provider: primary, model: gpt-6-sol }
+      - { provider: primary, model: claude-sonnet-5-5 }
+      - { provider: primary, model: kimi-k3 }
+    budgets: { monthlyUsd: 200, perStudentMonthlyUsd: 10 }
+adminRoutes: *demo

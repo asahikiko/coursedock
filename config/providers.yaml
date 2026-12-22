@@ -1,0 +1,15 @@
+# Example rates in USD per million tokens. Replace before use.
+providers:
+  primary:
+    label: Course relay
+    apiKeyEnv: PRIMARY_API_KEY
+    endpoints:
+      responses: ${PRIMARY_BASE_URL}
+      chat: ${PRIMARY_BASE_URL}
+      anthropic: ${PRIMARY_ANTHROPIC_URL}
+    models:
+      gpt-6-sol: gpt-6-sol
+      claude-sonnet-5-5: claude-sonnet-5-5
+      kimi-k3: kimi-k3
+    pricing:
+      default: { input: 4, cachedInput: 1, output: 16, multiplier: 1 }

@@ -1,0 +1,20 @@
+# systemd --user unit for the v2 app on the production host (docs/deployment.md).
+# Install: ln -sf ~/coursedock/deploy/coursedock.service ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now coursedock
+[Unit]
+Description=CourseDock
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/coursedock
+Environment=NODE_ENV=production
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=ENV_FILES=%h/coursedock/.env.local
+ExecStart=%h/.local/bin/node --import tsx apps/server/src/index.ts
+Restart=always
+RestartSec=3
+KillMode=mixed
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target

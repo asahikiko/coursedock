@@ -1,0 +1,17 @@
+institutes:
+  demo:
+    label: DEMO
+    emailDomains: [example.edu]
+    routes:
+      - { provider: fake, model: gpt-fake }
+      - { provider: fake, model: claude-fake }
+      - { provider: fake, model: kimi-fake }
+      - { provider: fake, model: kimi-fake, harness: codex }
+    budgets: { monthlyUsd: 100, perStudentMonthlyUsd: 5 }
+  north:
+    label: NORTH
+    emailDomains: [north.example.edu]
+    routes:
+      - { provider: fake, model: gpt-fake }
+    budgets: { monthlyUsd: 50, perStudentMonthlyUsd: 5 }
+adminRoutes: [{ provider: fake, model: gpt-fake }]

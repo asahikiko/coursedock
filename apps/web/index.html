@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>CourseDock</title>
+    <script>
+      // Dark is the default; only an explicit choice in Settings overrides it.
+      // Runs before the first paint so the app never flashes light.
+      // Keep in sync with DEFAULT_THEME in src/ui/theme.ts.
+      (function () {
+        var t;
+        try { t = localStorage.getItem('d8-theme'); } catch (e) { /* private mode */ }
+        if (t !== 'system' && t !== 'light' && t !== 'dark') t = 'dark';
+        if (t === 'system') delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = t;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+defaultModel: gpt-fake
+harnesses: { codex: { wire: responses }, claude-code: { wire: anthropic }, kimi: { wire: chat } }
+models:
+  gpt-fake: { label: Fake GPT, family: gpt, harness: codex, contextWindow: 200000, efforts: [low, medium, high], defaultEffort: low }
+  claude-fake: { label: Fake Claude, family: claude, harness: claude-code, efforts: [low, medium, high], defaultEffort: low }
+  kimi-fake: { label: Fake Kimi, family: kimi, harness: kimi, efforts: [low, high], defaultEffort: low }
