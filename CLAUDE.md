@@ -33,12 +33,10 @@
 - **Nothing of one course's exam is in the repository.** Problem sets live on the
   server in `DATA_DIR/exam-banks/`; code, tests and docs use made-up questions, and
   the assistant's instructions name no course (`docs/exams.md`, `skills/run-exam`).
-  The one exception, kept by the maintainer's decision, is the launch video
-  `docs/assets/intro.mp4`: it shows one question of DATA8014's Fall 2026 final quiz
-  (closed 2026-12-02) and its answer. Add nothing more.
-  The one exception, kept by the maintainer's decision, is the launch video
-  `docs/assets/intro.mp4`: it shows one question of DATA8014's Fall 2026 final quiz
-  (closed 2026-12-02) and its answer. Add nothing more.
+  The one exception, kept by the maintainer's decision, is the launch video in the
+  README (uploaded to GitHub; the first commit also holds it as `docs/assets/intro.mp4`):
+  it shows one question of DATA8014's Fall 2026 final quiz (closed 2026-12-02) and
+  its answer. Add nothing more.
 - **Institute scoping is decided in `policy/authorize.ts`.** Routes call it with the
   loaded resource; do not add a rank-only middleware and hope every route checks scope.
 - **Configuration changes are procedures, not UI.** Adding a provider, institute,

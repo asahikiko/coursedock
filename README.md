@@ -19,9 +19,7 @@
 </p>
 CourseDock is an agent-friendly course management platform, experimented in HKU DATA8014 in 2026 Fall.
 
-<p align="center">
-  <video src="docs/assets/intro.mp4" width="760" controls></video>
-</p>
+https://github.com/user-attachments/assets/0c7524c0-f63d-4755-9659-981e3966c348
 
 ## Quick start
 
