@@ -47,7 +47,7 @@ Our current design overfits to data8014 course, hence welcome to contribute.
 
 ## Acknowledgements
 
-Our pilot run is generously sponsored by [HKU IDS](https://datascience.hku.hk/), [EasyRouter](https://easyrouter.io/), and [Moonshot AI](https://www.moonshot.ai/).
+Our pilot run is generously sponsored by [HKU IDS](https://datascience.hku.hk/), [EasyRouter](https://easyrouter.io/), and [Moonshot AI](https://www.kimi.ai/).
 
 <p align="center">
   <a href="https://datascience.hku.hk/"><picture>
@@ -60,8 +60,8 @@ Our pilot run is generously sponsored by [HKU IDS](https://datascience.hku.hk/),
     <img align="middle" src="docs/assets/easyrouter-lockup.png" height="50" alt="EasyRouter">
   </picture></a>
   &emsp;&emsp;
-  <a href="https://www.moonshot.ai/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/moonshot-lockup-dark.png">
-    <img align="middle" src="docs/assets/moonshot-lockup.png" height="50" alt="Moonshot AI">
+  <a href="https://www.kimi.ai/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/kimi-lockup-dark.svg">
+    <img align="middle" src="docs/assets/kimi-lockup.svg" height="42" alt="Kimi">
   </picture></a>
 </p>
