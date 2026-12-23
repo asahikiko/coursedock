@@ -65,3 +65,7 @@ Our pilot run is generously sponsored by [HKU IDS](https://datascience.hku.hk/),
     <img align="middle" src="docs/assets/kimi-lockup.svg" height="42" alt="Kimi">
   </picture></a>
 </p>
+
+## License
+
+CourseDock is released under the [MIT License](LICENSE). The sponsor logos in `docs/assets/` belong to their owners and are not covered by it.

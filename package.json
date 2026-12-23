@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "An open-source course management platform with coding agents, featuring HKU DATA8014 as an example.",
+  "license": "MIT",
   "packageManager": "pnpm@10.14.0",
   "engines": { "node": ">=22.13" },
   "scripts": {
