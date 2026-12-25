@@ -109,7 +109,9 @@ harness's wire; `config/load.ts` rejects anything else at boot.
 ## Why harness adapters, not one protocol
 
 Each CLI has a native driving protocol: Codex app-server JSON-RPC, Claude Code
-stream-json, Kimi print-mode JSONL. Adapters keep each CLI's best features
+stream-json, Kimi print-mode JSONL. The shared `readLines` reader decodes UTF-8
+across stdout and stderr chunks so a split character survives JSON parsing.
+Adapters keep each CLI's best features
 (Codex question cards, Claude thinking deltas) and hide the differences behind
 `AgentEvent`. The UI and the persistence format know nothing about harnesses,
 so adding one is a server-only change (`skills/configure-harness`).
