@@ -113,7 +113,10 @@ the folder when unpacked. Two artifacts landing on the same name get `-2`,
 them.
 
 The archive is generated lazily and streamed through gzip, so a course-wide
-bundle never sits in memory. There is no `Content-Length`; browsers and curl
+bundle never sits in memory. Cancelling a download stops the tar reader. If
+reading an entry fails mid-stream, the download aborts. Discard the partial
+archive and retry after checking that the report is readable.
+There is no `Content-Length`; browsers and curl
 handle that. The file name is `assignment-<id>-<title>.tar.gz`, with
 `-<institute>` or `-<email>` when narrowed.
 
