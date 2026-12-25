@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { Readable } from 'node:stream';
+import { pipeline, Readable } from 'node:stream';
 import zlib from 'node:zlib';
 
 /**
@@ -85,5 +85,10 @@ export async function* tarBlocks(entries: Iterable<TarEntry> | AsyncIterable<Tar
 
 /** A gzip stream of the archive. */
 export function tarball(entries: Iterable<TarEntry> | AsyncIterable<TarEntry>): Readable {
-  return Readable.from(tarBlocks(entries)).pipe(zlib.createGzip());
+  const gzip = zlib.createGzip();
+  // Propagate read failures to the download and stop reading if the client disconnects.
+  pipeline(Readable.from(tarBlocks(entries)), gzip, () => {
+    // The response consumes errors on the returned stream.
+  });
+  return gzip;
 }
